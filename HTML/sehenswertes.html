@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine Webseite</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            🏠 Home
+        </a>
+        <a href="sehenswertes.html" class="logo">
+            👀 Sehenswertes
+        </a>
+
+        <a href="souveniers.html" class="logo">
+             🛍️ Souveniers 
+        </a>
+
+        <a href="restaurants.html" class="logo">
+            🍽️  Restaurants
+       </a>
+       
+       <a href="einkaufen.html" class="logo">
+        🛒 Einkaufen
+    </a>
+    <a href="spezialitäten.html" class="logo">
+        🇫🇮 Spezialitäten 
+  </a>
+       
+    </header>
+
+    <main class="map">
+    
+        <!-- LINKE SEITE -->
+        <aside class="map-links">
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                    <img src="../Bilder/brücke.jpg" class="galerie-bild aktiv" alt="Holzweg">
+                    <img src="../Bilder/wasser.jpg" class="galerie-bild" alt="Wasser">
+                    <img src="../Bilder/wasser2.jpg" class="galerie-bild" alt="Wasserfall">
+                    <img src="../Bilder/schaf.jpg" class="galerie-bild" alt="Schaf">
+
+                    <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                    <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+                </div>
+                <h3>Lammassaari</h3>
+                <p>
+                   Naturschutgebiet mit Wasserfall am Anfang, vielen Vöggeln, hoge Grässer und am ende auf einer Insel Schaffe
+                </p>
+                <a href = "https://maps.app.goo.gl/kyQ9nrnB5Lso6tFT6" target="blank"  class="maps-link"> 📍 Lammassaari</a>
+               <br> <a href = "https://maps.app.goo.gl/JY1cureQ6ySoroJXA" target="blank"  class="maps-link"> 📍 Wasserfälle</a>
+            </div>
+
+            <div class="info-box">
+                <div class="bild-galerie">
+                <img src="../Bilder/Park.jpg" class="galerie-bild aktiv"  alt="Park">
+                <img src="../Bilder/park1.jpg" class="galerie-bild "  alt="Park2">
+                <img src="../Bilder/park2.jpg" class="galerie-bild "  alt="Park">
+                <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+            </div>
+                <h3>Parks</h3>
+                <p>
+                    Die Parks sind sehr sauber und gut befplantzt 
+                </p>
+            </div>
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                <img src="../Bilder/Insel.jpg" class="galerie-bild aktiv"  alt="Insel">
+                <img src="../Bilder/Insel2.jpg" class="galerie-bild "  alt="Insel2">
+                <img src="../Bilder/Insel3.jpg" class="galerie-bild "  alt="Insel3">
+                <img src="../Bilder/Insel4.jpg" class="galerie-bild "  alt="Insel4">
+                <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+            </div>
+                <h3>Suomenlinna</h3>
+                <p>
+                   Eine ehemalige Festungsinsel, mit der Fähre schnell ereichbar. 
+                   Eintritt Kostenlos ca. 3-4 Stunden wenn man langsam erkundent. 
+                </p>
+                <a href = "https://maps.app.goo.gl/vGxPWrFbF8z2pggZA" target="blank"  class="maps-link"> 📍 Suomenlinna</a>
+            </div>
+    
+        </aside>
+    
+    
+        <!-- MITTE: KARTE -->
+        <section class="map-center">
+            <div id="karte"></div>
+
+            <div class="info-box grosses-bild">
+                <div class="bild-galerie">
+                    <img src="../Bilder/Kirche.jpg" class="galerie-bild aktiv" alt="Kirche">
+                    <img src="../Bilder/Markthalle.jpg" class="galerie-bild" alt="Markt">
+
+                    <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                    <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+                </div>
+                <h3>Uspenski-Kathedrale , Alte Markthalle und Helsinki Market Square </h3>
+                <p>
+                   Kirche kostet 5€ Eintritt, Markthalle und Markt direkt nebeneinander viele lokale Gerichte und Souveniers aber etwas teuer da sehr an Touristen gerichet 
+                </p>
+                <a href = "https://maps.app.goo.gl/Fk5swDQxTkDif4ah8" target="blank"  class="maps-link"> 📍 Uspenski-Kathedrale</a>
+               <br> <a href = "https://maps.app.goo.gl/RDhUSpfPUR1guW3c6" target="blank"  class="maps-link"> 📍 Kauppatori Market Square</a>
+               <br> <a href = "https://maps.app.goo.gl/GxTrxbiqtB9NBX5j9 " target="blank"  class="maps-link"> 📍 Alte Markthalle</a>
+            </div>
+        
+            </div>
+
+        </section>
+    
+    
+        <!-- RECHTE SEITE -->
+        <aside class="map-rechts">
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                    <img src="../Bilder/Neu.jpg" class="galerie-bild aktiv" alt="neue Biliotheke">
+                    <img src="../Bilder/Alt.jpg" class="galerie-bild" alt="Alte Biliotheke">
+
+                    <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                    <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+                </div>
+                <h3>Zentralbibliothek Oodi und Finnische Nationalbibliothek</h3>
+                <p>
+                    Beide Biliotheken sind Kostenfrei und leicht ereichbar, die Oodi sehr modern und viel technik die Nationalbibliothek sehr schön aber klein. 
+                </p>
+                <a href = "https://maps.app.goo.gl/W9b9RCmzEcwTCUp87" target="blank"  class="maps-link"> 📍 Zentralbibliothek Oodi</a>
+               <br> <a href = "https://maps.app.goo.gl/7t3R6VCw266NN3Hn6" target="blank"  class="maps-link"> 📍 Finnische Nationalbibliothek</a>
+            </div>
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                    <img src="../Bilder/Dom.jpg" class="galerie-bild aktiv" alt="Senatsplatz">
+                    <img src="../Bilder/unten.jpg" class="galerie-bild" alt="unten">
+
+                    <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                    <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+                </div>
+                <h3>Senatsplatz und Krypta</h3>
+                <p>
+                    Tolles Gebäude under dem Dom gibt es noch eine Hölle mit einem Cafe drin die toll aussieht.  
+                </p>
+                <a href = "https://maps.app.goo.gl/wTNMvW493QG6R8q49" target="blank"  class="maps-link"> 📍 Senatsplatz</a>
+               <br> <a href = "https://maps.app.goo.gl/fmX6eSySAgCCLEfKA" target="blank"  class="maps-link"> 📍 Krypta</a>
+            </div>
+
+            <div class="info-box">
+                <div class="bild-galerie">
+                    <img src="../Bilder/gans.jpg" class="galerie-bild aktiv" alt="Gans">
+                    <img src="../Bilder/Gans2.jpg" class="galerie-bild" alt="Gans2">
+                    <img src="../Bilder/Gans3.jpg" class="galerie-bild" alt="Schwan">
+                    <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                    <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+                </div>
+                <h3>Tiere</h3>
+                <p>
+                    Schöne finnische Tiere
+                </p>
+            </div>
+
+    
+
+    
+        </aside>
+    </main>
+        <script src="../JS/script.js"></script>
+        
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+        <script src="../JS/map2.js"></script>
+        <script src='https://ccmjs.github.io/tkless-components/comment/ccm.comment.min.js'></script><ccm-comment src='["ccm.get",{"name":"dms2-configs","url":"https://ccm2.inf.h-brs.de"},["comment","1786551076665X2124662508000783"]]'></ccm-comment>
+</body>
+</html>

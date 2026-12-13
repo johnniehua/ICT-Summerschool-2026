@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine Webseite</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            🏠 Home
+        </a>
+        <a href="sehenswertes.html" class="logo">
+            👀 Sehenswertes
+        </a>
+
+        <a href="souveniers.html" class="logo">
+             🛍️ Souveniers 
+        </a>
+
+        <a href="restaurants.html" class="logo">
+            🍽️  Restaurants
+       </a>
+       
+       <a href="einkaufen.html" class="logo">
+        🛒 Einkaufen
+    </a>
+    <a href="spezialitäten.html" class="logo">
+        🇫🇮 Spezialitäten 
+  </a>
+       
+    </header>
+
+    <main class="map">
+    
+        <!-- LINKE SEITE -->
+        <aside class="map-links">
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+
+                    <img src="../Bilder/Rams.jpg" class="galerie-bild aktiv" alt="Rams">
+            
+                    <img src="../Bilder/Rams2.jpg" class="galerie-bild" alt="Rams Essen">
+            
+                    <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                    <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+            
+                </div>
+                <h3>Rams Cafe</h3>
+                <p>
+                Cafe mit eigenen Bakwaren und vielen verschiedenen Kaffe Sorten. 
+                Filterkaffe 9€ Gebäck 6,5€ 
+                Normale Kaffe Kosten zwischen 4-6€ 
+                </p>
+                <a href = "https://maps.app.goo.gl/GwvHGdVKuQBKKwk67" target="blank"  class="maps-link"> 📍 Rams Roasters</a>
+                
+            </div>
+
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                <img src="../Bilder/ways2.png"  class="galerie-bild aktiv"  alt="Layers Bakery">
+                <img src="../Bilder/Way.jpg" class="galerie-bild"  alt="Crossoint">
+                <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+            </div>
+                <h3>Layers Bakery</h3>
+                <p>
+                   Eine Bäkerei die für ihre Crossoint bekannt sind. Sind gegen Mittags meist ausverkauft
+                   Normales Crossoint 4,5€, gefülltes 7,5€
+                </p>
+                <a href = "https://maps.app.goo.gl/ZfHNnzUEDtxBViYG6" target="blank"  class="maps-link"> 📍 Layers bakery</a>
+            </div>
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                <img src="../Bilder/Cheese.jpg" class="galerie-bild aktiv"  alt="Sandwich">
+                <img src="../Bilder/Cheese2.jpg" class="galerie-bild"  alt="Käse theke">
+                <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+            </div>
+                <h3>Rooling Cheese</h3>
+                <p>
+                    Ein Käse Laden der auch gegrillte Käse Sandwiches Anbietet.  
+                    Sandwich 12€
+                </p>
+                <a href = "https://maps.app.goo.gl/jVgxeECfZPGckCS26" target="blank"  class="maps-link"> 📍 Rooling Cheese</a>
+            </div>
+    
+        </aside>
+    
+    
+        <!-- MITTE: KARTE -->
+        <section class="map-center">
+            <div id="karte"></div>
+            <script src='https://ccmjs.github.io/tkless-components/comment/ccm.comment.min.js'></script><ccm-comment src='["ccm.get",{"name":"dms2-configs","url":"https://ccm2.inf.h-brs.de"},["comment","1786551076665X2124662508000783"]]'></ccm-comment>
+        </section>
+    
+    
+        <!-- RECHTE SEITE -->
+        <aside class="map-rechts">
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                <img src="../Bilder/BBQ.jpg" class="galerie-bild aktiv"  alt="BBQ">
+                <img src="../Bilder/BBq2.jpg" class="galerie-bild"  alt="Teller">
+                <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+            </div>
+                <h3>Seoul Good Kluuvi </h3>
+                <p>
+                   Ein All You Can Eat Buffet mit  Korean Fried Chicken
+                   Preis: 13,50€ - 14,50€ incl. Getränke
+                   Preis Leistung Super
+                </p>
+                <a href = "https://maps.app.goo.gl/rYnKQtGFsd4DmpwA8" target="blank"  class="maps-link"> 📍 Seoul Good Kluuvi</a>
+            </div>
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                <img src="../Bilder/Oni.jpg" class="galerie-bild aktiv"  alt="Musubi">
+                <img src="../Bilder/Oni2.jpg" class="galerie-bild"  alt="Tüte">
+                <img src="../Bilder/oni3.jpg" class="galerie-bild"  alt="Onigiri">
+
+                <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+            </div>
+                <h3>Onigiri Musubi</h3>
+                <p>
+                   Autentische Japanische Oninigiri 
+                   6€ das Stück, Teuer aber Lecker
+                </p>
+                <a href = "https://maps.app.goo.gl/rYnKQtGFsd4DmpwA8" target="blank"  class="maps-link"> 📍 Seoul Good Kluuvi</a>
+            </div>
+    
+            <div class="info-box">
+                <div class="bild-galerie">
+                <img src="../Bilder/friend.jpg" class="galerie-bild aktiv"  alt="Friend">
+                <img src="../Bilder/Burger.jpg" class="galerie-bild"  alt="Bürger">
+
+                <button class="zurueck" onclick="bildAendern(this, -1)">❮</button>
+                <button class="weiter" onclick="bildAendern(this, 1)">❯</button>
+            </div>
+                <h3>Friens & Burger und Hesburger</h3>
+                <p>
+                   Beide sind eigene Burgerketten von Finnland
+                   ich fand den von Friends deutlich besser.
+                    Bei beiden liegen Menüs bei ca.15€
+
+                </p>
+                <a href = "https://maps.app.goo.gl/rZhrBQCWVrDL5Qy49" target="blank"  class="maps-link"> 📍 Hesburger</a> <br>
+                <a href = "https://maps.app.goo.gl/E4Kp8qXNZaF89Bhd9" target="blank"  class="maps-link"> 📍 Friends & Burger</a>
+            </div>
+    
+        </aside>
+    </main>
+        <script src="../JS/script.js"></script>
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+        <script src="../JS/map.js"></script>
+</body>
+</html>

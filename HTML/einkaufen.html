@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine Webseite</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            🏠 Home
+        </a>
+        <a href="sehenswertes.html" class="logo">
+            👀 Sehenswertes
+        </a>
+
+        <a href="souveniers.html" class="logo">
+             🛍️ Souveniers 
+        </a>
+
+        <a href="restaurants.html" class="logo">
+            🍽️  Restaurants
+       </a>
+       
+       <a href="einkaufen.html" class="logo">
+        🛒 Einkaufen
+    </a>
+    <a href="spezialitäten.html" class="logo">
+        🇫🇮 Spezialitäten 
+  </a>
+       
+    </header>
+
+
+    <main class="map">
+    
+        <!-- LINKE SEITE -->
+        <aside class="map-links">
+    
+            <div class="info-box">
+                <img src="../Bilder/citymarket.jpg" alt="Citymarket">
+                <h3>Citymarket</h3>
+                <p>
+                 Grosse Einkaufskette in Finnland verkauft fast alles, fasst überall zu finden
+                </p>
+            </div>
+    
+            <div class="info-box">
+                <img src="../Bilder/prisma.jpg" alt="Prisma">
+                <h3>Prisma</h3>
+                <p>
+                Ebenfalls grosse Einkaufskette, gleich wie Citymarket
+                </p>
+            </div>
+    
+            <div class="info-box">
+                <img src="../Bilder/normal.jpg" alt="Normal">
+                <h3>Normal</h3>
+                <p>
+                    Ein Drogerie markt, wie "DM" in Deutschland
+                </p>
+            </div>
+    
+        </aside>
+    
+    
+        <!-- MITTE: KARTE -->
+        <section class="map-center">
+                <div id="karte"></div>
+    
+        </section>
+    
+    
+        <!-- RECHTE SEITE -->
+        <aside class="map-rechts">
+    
+            <div class="info-box">
+                <img src="../Bilder/mall.jpg" alt="Mall">
+                <h3>Mall of Tripla</h3>
+                <p>
+                    Großes Einkaufscentrum mit vielen Geschäften 
+                </p>
+                <a href = "https://maps.app.goo.gl/5DEj3e6x1XVE5z6DA" target="blank"  class="maps-link"> 📍 Mall of Tripla</a>
+                
+            </div>
+    
+            <div class="info-box">
+                <img src="../Bilder/halle2.jpg" alt="Marktplatz Hakaniemi">
+                <h3>Marktplatz Hakaniemi</h3>
+                <p>
+                    Eine andere Markhalle weiter weg vom Centrum.
+                    Größer und einheimischer als die im Centrum.
+                </p>
+                <a href = "https://maps.app.goo.gl/JEJsniNXBjQZzw3d7" target="blank"  class="maps-link"> 📍 Marktplatz Hakaniemi </a>
+            </div>
+    
+        </aside>
+    
+    </main>
+ 
+    <script src='https://ccmjs.github.io/tkless-components/comment/ccm.comment.min.js'></script><ccm-comment src='["ccm.get",{"name":"dms2-configs","url":"https://ccm2.inf.h-brs.de"},["comment","1786551076665X2124662508000783"]]'></ccm-comment>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../JS/map3.js"></script>
+</body>
+</html>
